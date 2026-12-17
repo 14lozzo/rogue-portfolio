@@ -16,4 +16,9 @@ content:
           - { name: category, label: Category, type: string }
           - { name: description, label: Story, type: text }
           - { name: cover, label: Cover, type: image }
-          - { name: images, label: Gallery, type: image, list: true }
+          - name: images
+            label: Gallery
+            type: image
+            options:
+              multiple: true
+              unique: true
