@@ -1,0 +1,19 @@
+media:
+  input: media
+  output: media
+content:
+  - name: portfolio
+    label: Portfolio
+    type: file
+    path: projects.json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: category, label: Category, type: string }
+          - { name: description, label: Story, type: text }
+          - { name: cover, label: Cover, type: image }
+          - { name: images, label: Gallery, type: image, list: true }
