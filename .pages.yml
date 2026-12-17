@@ -16,6 +16,15 @@ content:
           - { name: category, label: Category, type: string }
           - { name: description, label: Story, type: text }
           - { name: cover, label: Cover, type: image }
+          - name: layout
+            label: Gallery layout
+            type: select
+            options:
+              values:
+                - { label: Masonry, value: masonry }
+                - { label: Bento Grid, value: bento }
+                - { label: Editorial Magazine, value: editorial }
+                - { label: Contact Sheet, value: contact }
           - name: images
             label: Gallery
             type: image
